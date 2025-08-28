@@ -10,7 +10,7 @@ const port = 3000;
 const TARGET_URL = 'https://muhammed-anees-portfolio.netlify.app/';
 
 //helper function to ping the target url
-const pingUrl = async () =>{
+const pingUrl = async () => {
     try {
         const response = await axios.get(TARGET_URL);
         console.log(`Pinged ${TARGET_URL} - Status: ${response.status} - Time: ${new Date().toLocaleTimeString()}`);
@@ -26,7 +26,7 @@ cron.schedule('*/2 * * * * *', () => {
 
 
 app.get('/', (req, res) => {
-  res.send('Hello World!');
+    res.send('Hello World!');
 });
 app.listen(port, () => {
     console.log(`app listening at http://localhost:${port}`);
